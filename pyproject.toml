@@ -1,0 +1,10 @@
+[project]
+name = "zju-courses-group"
+version = "0.2.0"
+description = "通过金数据表单数据结合学在浙大学生名单，生成可供学在浙大导入的分组名单"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["pandas>=2.0", "python-calamine>=0.2", "openpyxl>=3.0"]
+
+[project.scripts]
+zju-courses-group = "main:main"
